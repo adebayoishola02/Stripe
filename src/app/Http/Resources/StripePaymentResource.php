@@ -24,7 +24,7 @@ class StripePaymentResource extends JsonResource
             'source_id'             => $this->source_id,
             'note'                  => $this->note,
             'receipt_url'           => $this->receipt_url,
-            'raw_response'          => $this->when($request->user()?->isAdmin(), $this->raw_response),
+            'raw_response'          => $this->raw_response,
             'created_at'            => $this->created_at?->toIso8601String(),
         ];
     }

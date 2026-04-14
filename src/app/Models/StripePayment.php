@@ -35,7 +35,7 @@ class StripePayment extends Model
         'raw_response' => 'array',
     ];
 
-    protected static function boot()
+    public static function boot()
     {
         parent::boot();
 
